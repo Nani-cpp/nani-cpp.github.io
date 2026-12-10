@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0b10">
+  <meta name="description" content="Daniela Tocino Jiménez, junior programmer (Unity, C#). Game jam projects playable in the browser, experience, skills and contact.">
+  <title>Daniela Tocino Jiménez | Junior Programmer</title>
+  <link rel="icon" href="Assets/Images/daniela.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Spectral:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/navigation.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/scroll-offset.js" defer></script>
+  <script src="js/features-highlight.js" defer></script>
+  <script src="js/devlog.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+  <script src="js/project-tabs.js" defer></script>
+  <script src="js/translations.js" defer></script>
+  <script src="js/language.js" defer></script>
+</head>
+<body>
+
+  <a class="enlace-saltar-contenido" href="#contenido-principal">Skip to content</a>
+
+  <header class="cabecera-principal">
+    <nav class="navegacion-principal" aria-label="Main navigation">
+      <ul class="navegacion-principal__lista" id="menu-navegacion">
+        <li class="navegacion-principal__item--marca">
+          <a class="cabecera-principal__marca" href="#inicio" aria-label="Go to the top">
+            <img class="cabecera-principal__logo" src="Assets/Images/daniela.jpg" alt="" width="48" height="48">
+          </a>
+        </li>
+        <li><a class="navegacion-principal__enlace" href="#inicio">Home</a></li>
+        <li><a class="navegacion-principal__enlace" href="#sobre-mi">About</a></li>
+        <li><a class="navegacion-principal__enlace" href="#proyectos">Projects</a></li>
+        <li><a class="navegacion-principal__enlace" href="#experiencia">Experience</a></li>
+        <li><a class="navegacion-principal__enlace" href="#habilidades">Skills</a></li>
+        <li><a class="navegacion-principal__enlace" href="#contacto">Contact</a></li>
+        <li class="navegacion-principal__item--demo"><a class="navegacion-principal__enlace navegacion-principal__enlace--destacado" href="Assets/Resume/Daniela-Tocino-Jimenez-Resume.pdf" download>Resume</a></li>
+        <li class="navegacion-principal__item--idioma">
+          <button class="selector-idioma" id="selector-idioma" type="button" aria-label="Change language: switch to Spanish" title="Change language: switch to Spanish">
+            <span class="selector-idioma__opcion" data-lang="en" lang="en" aria-hidden="true">EN</span>
+            <span class="selector-idioma__opcion" data-lang="es" lang="es" aria-hidden="true">ES</span>
+          </button>
+        </li>
+        <li class="navegacion-principal__item--menu">
+          <button class="menu-movil" id="boton-menu" type="button" aria-expanded="false" aria-controls="menu-navegacion" aria-label="Open menu" title="Open menu">
+            <span class="menu-movil__barra" aria-hidden="true"></span>
+            <span class="menu-movil__barra" aria-hidden="true"></span>
+            <span class="menu-movil__barra" aria-hidden="true"></span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido-principal" class="contenido-principal">
+
+    <section id="inicio" class="seccion seccion-inicio" aria-labelledby="titulo-inicio">
+      <div class="seccion-inicio__texto">
+        <h1 id="titulo-inicio" class="seccion-inicio__titulo">Daniela Tocino Jiménez</h1>
+        <p class="seccion-inicio__rol">Junior Programmer</p>
+        <p class="seccion-inicio__presentacion">Unity (C#) gameplay programmer: player controllers, cameras, interaction and inventory systems.</p>
+        <a class="boton boton--principal" href="#proyectos">View projects</a>
+        <p class="seccion-inicio__nota">Móstoles, Madrid, Spain</p>
+      </div>
+
+      <figure class="seccion-inicio__multimedia">
+        <div class="monitor__barra" aria-hidden="true">
+          <span class="monitor__titulo">Who is Killing Me?</span>
+          <span class="monitor__dato">Brackeys Game Jam 2026.2</span>
+        </div>
+        <a class="monitor__pantalla" href="#who-is-killing-me">
+          <img src="https://img.itch.zone/aW1nLzI5NjE4NTY0LnBuZw==/original/REWd4l.png" alt="Cover of Who is Killing Me?" width="630" height="500">
+        </a>
+        <figcaption class="seccion-inicio__pie">Who is Killing Me?: top 20% of 2,000+ entries.</figcaption>
+      </figure>
+    </section>
+
+    <section id="sobre-mi" class="seccion seccion-perfil" aria-labelledby="titulo-sobre-mi">
+      <header class="seccion__encabezado">
+        <h2 id="titulo-sobre-mi" class="seccion__titulo">About me</h2>
+      </header>
+
+      <div class="perfil">
+        <article class="perfil__tarjeta">
+          <img class="perfil__foto" src="Assets/Images/daniela.jpg" alt="Portrait of Daniela Tocino Jiménez" width="240" height="240" loading="lazy">
+          <h3 class="perfil__nombre">Daniela Tocino Jiménez</h3>
+          <p class="perfil__rol">Junior Programmer</p>
+          <p class="perfil__lugar">Móstoles, Madrid, Spain</p>
+        </article>
+
+        <div class="historia">
+          <p class="historia__texto">Final-year Game Development and Design student and Unity (C#) gameplay programmer with two ranked game jam releases, used to working in teams with Agile methodologies.</p>
+        </div>
+      </div>
+
+      <section class="mision-vision" aria-labelledby="titulo-formacion">
+        <h3 id="titulo-formacion" class="mision-vision__titulo">Education and languages</h3>
+        <div class="mision-vision__contenedor">
+          <article class="mision-vision__bloque">
+            <h4 class="mision-vision__subtitulo">Education</h4>
+            <p class="mision-vision__destacado">Bachelor's Degree in Game Development and Design</p>
+            <p>King Juan Carlos University (URJC), Madrid</p>
+            <p class="mision-vision__fecha">Sep. 2023 – Expected Jun. 2027</p>
+          </article>
+          <article class="mision-vision__bloque">
+            <h4 class="mision-vision__subtitulo">Languages</h4>
+            <dl class="idiomas">
+              <div class="idiomas__fila"><dt>Spanish</dt><dd>Native</dd></div>
+              <div class="idiomas__fila"><dt>English</dt><dd>C1 – Cambridge C1 Advanced (CAE)</dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section id="proyectos" class="seccion seccion-juego" aria-labelledby="titulo-proyectos">
+      <header class="seccion__encabezado">
+        <h2 id="titulo-proyectos" class="seccion__titulo">Projects</h2>
+        <p class="seccion__introduccion">Two game jam releases, both ranked and playable in the browser.</p>
+      </header>
+
+      <nav class="selector-proyectos" aria-label="Choose a project">
+        <a class="selector-proyectos__tarjeta" href="#who-is-killing-me" data-proyecto="who-is-killing-me">
+          <img class="selector-proyectos__portada" src="https://img.itch.zone/aW1nLzI5NjE4NTY0LnBuZw==/original/REWd4l.png" alt="" width="630" height="500">
+          <span class="selector-proyectos__tecnologias"><span class="etiqueta-tecnologia">Unity</span><span class="etiqueta-tecnologia">C#</span></span>
+          <span class="selector-proyectos__info">
+            <span class="selector-proyectos__fila">
+              <span class="selector-proyectos__numero">01</span>
+              <span class="selector-proyectos__genero">3D · Murder mystery</span>
+            </span>
+            <span class="selector-proyectos__nombre">Who is Killing Me?</span>
+            <span class="selector-proyectos__fila">
+              <span class="selector-proyectos__jam">Brackeys Game Jam 2026.2</span>
+              <span class="selector-proyectos__resultado">Top 20% of 2,000+</span>
+            </span>
+          </span>
+          <span class="selector-proyectos__estado" aria-hidden="true">
+            <span class="selector-proyectos__ver">View project</span>
+            <span class="selector-proyectos__viendo">Viewing</span>
+          </span>
+        </a>
+        <a class="selector-proyectos__tarjeta" href="#onyon-rescue" data-proyecto="onyon-rescue">
+          <img class="selector-proyectos__portada" src="https://img.itch.zone/aW1nLzI5MzE3NzcyLnBuZw==/original/DBsIBv.png" alt="" width="630" height="500">
+          <span class="selector-proyectos__tecnologias"><span class="etiqueta-tecnologia">Unity</span><span class="etiqueta-tecnologia">C#</span></span>
+          <span class="selector-proyectos__info">
+            <span class="selector-proyectos__fila">
+              <span class="selector-proyectos__numero">02</span>
+              <span class="selector-proyectos__genero">2D · Pixel-art platformer</span>
+            </span>
+            <span class="selector-proyectos__nombre">On'yo(n) Rescue</span>
+            <span class="selector-proyectos__fila">
+              <span class="selector-proyectos__jam">Girly Game Jam #4</span>
+              <span class="selector-proyectos__resultado">33rd of 81</span>
+            </span>
+          </span>
+          <span class="selector-proyectos__estado" aria-hidden="true">
+            <span class="selector-proyectos__ver">View project</span>
+            <span class="selector-proyectos__viendo">Viewing</span>
+          </span>
+        </a>
+      </nav>
+
+      <article id="who-is-killing-me" class="proyecto" data-subseccion aria-labelledby="titulo-wikm">
+        <header class="proyecto__cabecera">
+          <h3 id="titulo-wikm" class="proyecto__titulo">Who is Killing Me?</h3>
+          <p class="proyecto__pitch">A 3D murder mystery: you play Sam, caught in a death loop after being murdered at a housewarming party. Talk to the guests, search the rooms for clues and review the evidence to reveal the killer.</p>
+        </header>
+
+        <dl class="ficha-juego">
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Jam</dt>
+            <dd class="ficha-juego__valor">Brackeys Game Jam 2026.2</dd>
+          </div>
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Result</dt>
+            <dd class="ficha-juego__valor">400th of 2,000+ (top 20%)</dd>
+          </div>
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Team</dt>
+            <dd class="ficha-juego__valor">14 people, 5 programmers</dd>
+          </div>
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Duration</dt>
+            <dd class="ficha-juego__valor">7 days · Aug. 2026</dd>
+          </div>
+        </dl>
+        <p class="proyecto__herramientas">Unity · C# · FMOD · Git LFS · Fork · Trello</p>
+
+        <section class="caracteristicas" aria-labelledby="titulo-wikm-aportes">
+          <h4 id="titulo-wikm-aportes" class="caracteristicas__titulo">My contributions</h4>
+          <ul class="caracteristicas__lista">
+            <li class="caracteristica">
+              <h5 class="caracteristica__titulo">Player controller and camera</h5>
+              <p class="caracteristica__descripcion">Built the player controller, camera and inspect/collect interactions that every puzzle and clue in the game is built on.</p>
+            </li>
+            <li class="caracteristica">
+              <h5 class="caracteristica__titulo">Inventory and hints</h5>
+              <p class="caracteristica__descripcion">Architected the data-driven inventory and hint systems with ScriptableObjects, the backbone of the investigation loop, keeping items and clues available after use.</p>
+            </li>
+            <li class="caracteristica">
+              <h5 class="caracteristica__titulo">Game flow</h5>
+              <p class="caracteristica__descripcion">Connected the full game flow from start to ending: accusation board and suspect logic, phone password puzzle, NPC speech bubbles, cutscene manager and win scene, integrating the artists' 3D models.</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="reto" aria-labelledby="titulo-wikm-reto">
+          <h4 id="titulo-wikm-reto" class="subtitulo-bloque">Challenge</h4>
+          <div class="reto__panel">
+            <h5 class="reto__titulo">Testing without the full game</h5>
+            <dl class="reto__pasos">
+              <div class="reto__paso">
+                <dt class="reto__etiqueta">Problem</dt>
+                <dd class="reto__texto">My systems depended on art and on teammates' systems that were only ready late in the jam, so the full game loop couldn't be tested until the end.</dd>
+              </div>
+              <div class="reto__paso">
+                <dt class="reto__etiqueta">Solution</dt>
+                <dd class="reto__texto">I tested the player controller, camera and inventory with placeholder 3D assets, so they were ready to plug in when the real pieces arrived.</dd>
+              </div>
+              <div class="reto__paso">
+                <dt class="reto__etiqueta">Result</dt>
+                <dd class="reto__texto">My systems worked on first integration. After release, I playtested the build and identified the remaining bugs.</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <div class="proyecto__medios">
+          <section class="seccion-capturas" aria-labelledby="titulo-wikm-capturas">
+            <h4 id="titulo-wikm-capturas" class="subtitulo-bloque">Screenshots</h4>
+            <div class="carrusel" role="region" aria-roledescription="carousel" aria-label="Screenshots of Who is Killing Me?">
+              <div class="carrusel__visor">
+                <button class="carrusel__flecha" type="button" data-carrusel="anterior" aria-label="Previous screenshot">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                </button>
+                <ul class="carrusel__pista" tabindex="0" aria-label="Screenshots, swipe or use the keyboard arrows">
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="1 of 5">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="Assets/Images/who-is-killing-me/inspect-portrait.webp" alt="Screenshot 1 of Who is Killing Me?" width="2000" height="1249" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="2 of 5">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="Assets/Images/who-is-killing-me/inventory.webp" alt="Screenshot 2 of Who is Killing Me?" width="2000" height="1249" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="3 of 5">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="Assets/Images/who-is-killing-me/dialogue.webp" alt="Screenshot 3 of Who is Killing Me?" width="2000" height="1249" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="4 of 5">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="Assets/Images/who-is-killing-me/bar.webp" alt="Screenshot 4 of Who is Killing Me?" width="2000" height="1249" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="5 of 5">
+                    <figure class="captura">
+                      <img class="captura__imagen captura__imagen--entera" src="https://img.itch.zone/aW1nLzI5NjE4NTY0LnBuZw==/original/REWd4l.png" alt="Cover of Who is Killing Me?" width="630" height="500" loading="lazy">
+                    </figure>
+                  </li>
+                </ul>
+                <button class="carrusel__flecha" type="button" data-carrusel="siguiente" aria-label="Next screenshot">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                </button>
+                <div class="carrusel__indicadores">
+                  <div class="carrusel__puntos" role="group" aria-label="Choose screenshot"></div>
+                  <button class="carrusel__pausa" type="button" data-reproduciendo="true" aria-label="Pause autoplay">
+                    <svg class="carrusel__icono-pausa" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                    <svg class="carrusel__icono-play" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="jugar-wikm" class="seccion-demo" aria-labelledby="titulo-wikm-demo">
+            <h4 id="titulo-wikm-demo" class="subtitulo-bloque">Play it</h4>
+            <p class="seccion__introduccion">Press «Run game». Keyboard and mouse, best in full screen.</p>
+            <div class="demo">
+              <iframe class="demo__marco" src="https://itch.io/embed-upload/19052492?color=0c0b10" title="Playable build of Who is Killing Me?" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy">
+                <a href="https://zxmbi.itch.io/who-is-killing-me">Play Who is Killing Me? on itch.io</a>
+              </iframe>
+            </div>
+            <p class="demo__nota">Not loading? <a href="https://zxmbi.itch.io/who-is-killing-me" target="_blank" rel="noopener">Open it on itch.io</a></p>
+          </section>
+        </div>
+      </article>
+
+      <article id="onyon-rescue" class="proyecto" data-subseccion aria-labelledby="titulo-onyon">
+        <header class="proyecto__cabecera">
+          <h3 id="titulo-onyon" class="proyecto__titulo">On'yo(n) Rescue</h3>
+          <p class="proyecto__pitch">A 2D pixel-art platformer made in 9 days for Girly Game Jam #4, with strong positive feedback from the itch.io community.</p>
+        </header>
+
+        <dl class="ficha-juego">
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Jam</dt>
+            <dd class="ficha-juego__valor">Girly Game Jam #4</dd>
+          </div>
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Result</dt>
+            <dd class="ficha-juego__valor">33rd of 81</dd>
+          </div>
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Team</dt>
+            <dd class="ficha-juego__valor">10 people, 4 programmers</dd>
+          </div>
+          <div class="ficha-juego__dato">
+            <dt class="ficha-juego__etiqueta">Duration</dt>
+            <dd class="ficha-juego__valor">9 days · Aug. 2026</dd>
+          </div>
+        </dl>
+        <p class="proyecto__herramientas">Unity · C# · FMOD · Git LFS · Fork · Trello</p>
+
+        <section class="caracteristicas" aria-labelledby="titulo-onyon-aportes">
+          <h4 id="titulo-onyon-aportes" class="caracteristicas__titulo">My contributions</h4>
+          <ul class="caracteristicas__lista">
+            <li class="caracteristica">
+              <h5 class="caracteristica__titulo">Key-and-door progression</h5>
+              <p class="caracteristica__descripcion">Implemented the key-and-door unlock mechanic and its UI, which controls the player's progression through the level.</p>
+            </li>
+            <li class="caracteristica">
+              <h5 class="caracteristica__titulo">VFX and shaders</h5>
+              <p class="caracteristica__descripcion">Programmed visual effects and shaders that gave the game its visual feedback and polish.</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="reto" aria-labelledby="titulo-onyon-reto">
+          <h4 id="titulo-onyon-reto" class="subtitulo-bloque">Challenge</h4>
+          <div class="reto__panel">
+            <h5 class="reto__titulo">Multi-key doors</h5>
+            <dl class="reto__pasos">
+              <div class="reto__paso">
+                <dt class="reto__etiqueta">Problem</dt>
+                <dd class="reto__texto">Some doors needed several keys, and the player had to see their progress as each key went in, inspired by the locked doors in the Ori games. Tracked with separate flags, the door's logic and its visuals could fall out of sync.</dd>
+              </div>
+              <div class="reto__paso">
+                <dt class="reto__etiqueta">Solution</dt>
+                <dd class="reto__texto">I built the door system from scratch as a state machine: each state controls both how the door looks and what it allows, so the two always match.</dd>
+              </div>
+              <div class="reto__paso">
+                <dt class="reto__etiqueta">Result</dt>
+                <dd class="reto__texto">The system worked as designed and drives the key-and-door progression through the level.</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <div class="proyecto__medios">
+          <section class="seccion-capturas" aria-labelledby="titulo-onyon-capturas">
+            <h4 id="titulo-onyon-capturas" class="subtitulo-bloque">Screenshots</h4>
+            <div class="carrusel" role="region" aria-roledescription="carousel" aria-label="Screenshots of On'yo(n) Rescue">
+              <div class="carrusel__visor">
+                <button class="carrusel__flecha" type="button" data-carrusel="anterior" aria-label="Previous screenshot">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                </button>
+                <ul class="carrusel__pista" tabindex="0" aria-label="Screenshots, swipe or use the keyboard arrows">
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="1 of 6">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="https://img.itch.zone/aW1hZ2UvNDg5NzkxNy8yOTM0MDU3Mi5wbmc=/original/GpG87H.png" alt="Screenshot 1 of On'yo(n) Rescue" width="1280" height="720" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="2 of 6">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="https://img.itch.zone/aW1hZ2UvNDg5NzkxNy8yOTM0MDU4MS5wbmc=/original/5bZ9DN.png" alt="Screenshot 2 of On'yo(n) Rescue" width="1280" height="720" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="3 of 6">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="https://img.itch.zone/aW1hZ2UvNDg5NzkxNy8yOTM0MDU4Ni5wbmc=/original/S2SJkL.png" alt="Screenshot 3 of On'yo(n) Rescue" width="1280" height="720" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="4 of 6">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="https://img.itch.zone/aW1hZ2UvNDg5NzkxNy8yOTM0MDU4OS5wbmc=/original/Oz1r1a.png" alt="Screenshot 4 of On'yo(n) Rescue" width="1280" height="720" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="5 of 6">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="https://img.itch.zone/aW1hZ2UvNDg5NzkxNy8yOTM0MDYwNC5wbmc=/original/2ihYNt.png" alt="Screenshot 5 of On'yo(n) Rescue" width="1280" height="720" loading="lazy">
+                    </figure>
+                  </li>
+                  <li class="carrusel__diapositiva" aria-roledescription="slide" aria-label="6 of 6">
+                    <figure class="captura">
+                      <img class="captura__imagen" src="https://img.itch.zone/aW1hZ2UvNDg5NzkxNy8yOTM0MDYxMi5wbmc=/original/u995La.png" alt="Screenshot 6 of On'yo(n) Rescue" width="1280" height="720" loading="lazy">
+                    </figure>
+                  </li>
+                </ul>
+                <button class="carrusel__flecha" type="button" data-carrusel="siguiente" aria-label="Next screenshot">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                </button>
+                <div class="carrusel__indicadores">
+                  <div class="carrusel__puntos" role="group" aria-label="Choose screenshot"></div>
+                  <button class="carrusel__pausa" type="button" data-reproduciendo="true" aria-label="Pause autoplay">
+                    <svg class="carrusel__icono-pausa" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                    <svg class="carrusel__icono-play" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="jugar-onyon" class="seccion-demo" aria-labelledby="titulo-onyon-demo">
+            <h4 id="titulo-onyon-demo" class="subtitulo-bloque">Play it</h4>
+            <p class="seccion__introduccion">Press «Run game». Best in full screen.</p>
+            <div class="demo">
+              <iframe class="demo__marco" src="https://itch.io/embed-upload/18943185?color=0c0b10" title="Playable build of On'yo(n) Rescue" allow="fullscreen; autoplay; gamepad" allowfullscreen loading="lazy">
+                <a href="https://zxmbi.itch.io/onyon-rescue">Play On'yo(n) Rescue on itch.io</a>
+              </iframe>
+            </div>
+            <p class="demo__nota">Not loading? <a href="https://zxmbi.itch.io/onyon-rescue" target="_blank" rel="noopener">Open it on itch.io</a></p>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="experiencia" class="seccion seccion-devlog" aria-labelledby="titulo-experiencia">
+      <header class="seccion__encabezado">
+        <h2 id="titulo-experiencia" class="seccion__titulo">Experience</h2>
+      </header>
+
+      <ol class="linea-tiempo">
+        <li class="hito hito--en-curso">
+          <article class="hito__contenido">
+            <header class="hito__cabecera">
+              <h3 class="hito__titulo">Bachelor's Degree in Game Development and Design</h3>
+              <p class="hito__periodo">Sep. 2023 – Expected Jun. 2027</p>
+            </header>
+            <section class="hito__bloque">
+              <h4 class="hito__subtitulo">King Juan Carlos University (URJC), Madrid</h4>
+              <p class="hito__texto">Final year. Expected graduation: June 2027.</p>
+            </section>
+          </article>
+        </li>
+        <li class="hito">
+          <article class="hito__contenido">
+            <header class="hito__cabecera">
+              <h3 class="hito__titulo">Girly Game Jam #4: On'yo(n) Rescue</h3>
+              <p class="hito__periodo">Aug. 2026</p>
+            </header>
+            <section class="hito__bloque">
+              <h4 class="hito__subtitulo">Team</h4>
+              <ul class="hito__tareas">
+                <li>One of 4 programmers (3 after one left early) in a 10-person team.</li>
+                <li>Joined a team of developers I had never worked with.</li>
+                <li>Adapted quickly to their professional pipeline (Git LFS, Fork, FMOD) and Scrum workflow on Trello.</li>
+              </ul>
+            </section>
+            <section class="hito__bloque">
+              <h4 class="hito__subtitulo">Result</h4>
+              <ul class="hito__tareas">
+                <li>Ranked 33rd of 81 entries in a 9-day jam.</li>
+                <li>Strong positive feedback from the itch.io community.</li>
+              </ul>
+            </section>
+          </article>
+        </li>
+        <li class="hito">
+          <article class="hito__contenido">
+            <header class="hito__cabecera">
+              <h3 class="hito__titulo">Brackeys Game Jam 2026.2: Who is Killing Me?</h3>
+              <p class="hito__periodo">Aug. 2026</p>
+            </header>
+            <section class="hito__bloque">
+              <h4 class="hito__subtitulo">Team</h4>
+              <ul class="hito__tareas">
+                <li>One of 5 programmers in a 14-person team, responsible for the core gameplay and interaction systems.</li>
+                <li>Rejoined the same team from Girly Game Jam #4 after a successful first collaboration.</li>
+                <li>Planned work in Scrum sprints on Trello.</li>
+              </ul>
+            </section>
+            <section class="hito__bloque">
+              <h4 class="hito__subtitulo">Result</h4>
+              <ul class="hito__tareas">
+                <li>Ranked 400th of 2,000+ entries (top 20%) in a 7-day jam.</li>
+                <li>Helped identify bugs in a post-jam update.</li>
+              </ul>
+            </section>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section id="habilidades" class="seccion seccion-habilidades" aria-labelledby="titulo-habilidades">
+      <header class="seccion__encabezado">
+        <h2 id="titulo-habilidades" class="seccion__titulo">Technical skills</h2>
+      </header>
+
+      <dl class="habilidades__lista">
+        <div class="habilidad">
+          <dt class="habilidad__grupo" data-es="Lenguajes">Languages</dt>
+          <dd class="habilidad__valor">C++, C#, C, Python, HLSL, Lua, Java, JavaScript, HTML, CSS, SQL</dd>
+        </div>
+        <div class="habilidad">
+          <dt class="habilidad__grupo">Engines</dt>
+          <dd class="habilidad__valor">Unreal Engine (C++, Blueprints), Unity</dd>
+        </div>
+        <div class="habilidad">
+          <dt class="habilidad__grupo">Game programming</dt>
+          <dd class="habilidad__valor">Gameplay systems, player controllers, camera systems, UI programming, data-driven design (ScriptableObjects), shaders and VFX, rapid prototyping</dd>
+        </div>
+        <div class="habilidad">
+          <dt class="habilidad__grupo">Software engineering</dt>
+          <dd class="habilidad__valor">Game design patterns (Singleton, Observer, State, Command), OOP, SOLID principles, event-driven architecture, data structures and algorithms</dd>
+        </div>
+        <div class="habilidad">
+          <dt class="habilidad__grupo">Testing and quality</dt>
+          <dd class="habilidad__valor">Manual testing, bug reproduction and reporting, debugging, playtesting</dd>
+        </div>
+        <div class="habilidad">
+          <dt class="habilidad__grupo">Tools and methodologies</dt>
+          <dd class="habilidad__valor">Git, Git LFS, GitHub, GitHub Desktop, Fork, FMOD, Jira, Trello, Visual Studio, Visual Studio Code. Agile, Scrum, sprint planning</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="contacto" class="seccion seccion-contacto" aria-labelledby="titulo-contacto">
+      <header class="seccion__encabezado">
+        <h2 id="titulo-contacto" class="seccion__titulo">Contact</h2>
+        <p class="seccion__introduccion">Open to internships and junior programming roles.</p>
+      </header>
+
+      <div class="contacto__rejilla">
+        <div class="contacto__redes">
+          <nav class="redes-sociales" aria-label="Profiles">
+            <ul class="redes-sociales__lista">
+              <li><a class="red-social" href="https://www.linkedin.com/in/daniela-tocino-jimenez" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a class="red-social" href="https://github.com/Nani-cpp" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a class="red-social" href="Assets/Resume/Daniela-Tocino-Jimenez-Resume.pdf" download>Resume (PDF)</a></li>
+            </ul>
+          </nav>
+
+          <address class="datos-contacto">
+            <p>Email: <a href="mailto:nanidani.cpp@gmail.com">nanidani.cpp@gmail.com</a></p>
+          </address>
+        </div>
+
+        <button class="boton boton--principal contacto__desplegar" id="contacto-desplegar" type="button" aria-expanded="false" aria-controls="formulario-contacto">
+          <span>Send a message</span>
+          <svg class="contacto__chevron" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+
+        <form class="formulario-contacto" id="formulario-contacto" action="https://formsubmit.co/nanidani.cpp@gmail.com" method="post">
+          <input type="hidden" name="_subject" value="New message from the portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+          <div class="formulario-contacto__campo">
+            <label class="formulario-contacto__etiqueta" for="contacto-nombre">Name</label>
+            <input class="formulario-contacto__entrada" type="text" id="contacto-nombre" name="name" autocomplete="name" required>
+          </div>
+          <div class="formulario-contacto__campo">
+            <label class="formulario-contacto__etiqueta" for="contacto-correo">Email address</label>
+            <input class="formulario-contacto__entrada" type="email" id="contacto-correo" name="email" autocomplete="email" required>
+          </div>
+          <div class="formulario-contacto__campo">
+            <label class="formulario-contacto__etiqueta" for="contacto-mensaje">Message</label>
+            <textarea class="formulario-contacto__entrada" id="contacto-mensaje" name="message" rows="4" required></textarea>
+          </div>
+          <p class="formulario-contacto__aviso">Your data is only used to reply to you. <a href="privacidad.html">Privacy policy</a></p>
+          <button class="boton boton--principal" type="submit">Send message</button>
+          <p class="formulario-contacto__estado" id="contacto-estado" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie-pagina">
+    <p class="pie-pagina__copyright">© 2026 Daniela Tocino Jiménez. All rights reserved.</p>
+    <nav class="pie-pagina__navegacion" aria-label="Legal links">
+      <ul class="pie-pagina__lista">
+        <li><a href="aviso-legal.html">Legal notice</a></li>
+        <li><a href="privacidad.html">Privacy policy</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <button class="boton-subir" id="boton-subir" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+</body>
+</html>
