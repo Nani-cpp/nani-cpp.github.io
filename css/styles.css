@@ -1039,17 +1039,6 @@ body::before {
   opacity: 0.8;
 }
 
-.captura::after {
-  content: "";
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  right: 10px;
-  aspect-ratio: 16 / 9;
-  pointer-events: none;
-  background: linear-gradient(180deg, transparent 72%, rgba(12, 11, 16, 0.65) 100%);
-}
-
 .captura__imagen {
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -1589,12 +1578,15 @@ body::before {
 
 .carrusel__indicadores {
   position: absolute;
-  top: calc(var(--y-img) + var(--alto-img) - 24px - 10px);
+  top: calc(var(--y-img) + var(--alto-img) - 24px - 18px);
   left: 50%;
   z-index: 2;
   display: flex;
   align-items: center;
   gap: 8px;
+  padding: 4px 6px 4px 12px;
+  background: rgba(12, 11, 16, 0.6);
+  border-radius: 999px;
   transform: translateX(-50%);
 }
 
@@ -2872,6 +2864,21 @@ html[lang="es"] .selector-idioma__opcion[data-lang="es"] {
 
 .formulario-contacto__estado[hidden] {
   display: none;
+}
+
+.formulario-contacto__error {
+  color: #ff9aa6;
+  font-size: var(--fs-xs);
+}
+
+.formulario-contacto__error[hidden] {
+  display: none;
+}
+
+.formulario-contacto__entrada[aria-invalid="true"],
+.formulario-contacto__entrada[aria-invalid="true"]:hover {
+  border-color: rgba(255, 123, 138, 0.6);
+  border-bottom-color: #ff7b8a;
 }
 
 .formulario-contacto__estado[data-tipo="ok"] {
